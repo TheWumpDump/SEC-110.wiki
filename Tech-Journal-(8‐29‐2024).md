@@ -29,7 +29,7 @@ The biggest trade-off for security is convenience. As security increases, conven
 - Directive (Telling users what to or what not to do)
 
 # Defense in Depth
-"Like an onion, [it has] layers" - _Shrek_, 2001
+"Like onions, [it has] layers" - _Shrek_, 2001
 
 # Threat Actors
 ## Who
