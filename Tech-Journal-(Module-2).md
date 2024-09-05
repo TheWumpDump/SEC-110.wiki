@@ -30,3 +30,42 @@
    * The biggest exception to this is Google's datacenter in Silicon Valley, but that is secured in MANY other ways.
 * Barriers, security guards, video cameras, fences, keycards, UAVs, and other ways to keep outsiders out are often used for important buildings in all sectors.
    * Most of these are not remotely necessary for every building, but large corporations will use most if not all of these to some degree.
+
+
+# Data
+## Levels of security
+![crappydatadiagram](https://github.com/user-attachments/assets/68257650-3914-4f0a-83d4-5779ced30bcd)
+## What is Data?
+* Regulated Data
+   * needs to have access controlled by some means
+* IP Data
+   * Data about intellectual property
+* Trade Secret Data
+   * Self-explanatory
+* Legal Data
+   * Data related to legal proceedings, often required to be secured.
+* Financial Data
+   * Almost always required to be secured, includes credit cards and SSNs.
+* Human-readable Data
+   * plaintext, pdf files, etc.
+* Non-Human-Readable Data
+   * QR codes, Barcodes, encrypted data, etc.
+## How is Data?
+### Data in processing
+* Data being modified but not moving between devices
+### Data in transit
+* Data moving from device to device, may or may not be processed as well.
+### Data at rest
+* Data on a hard drive or other storage device, not being used.
+## Where is Data?
+### Geolocation
+* A term encompassing all methods to identify the physical source of data.
+## How to Data?
+### Minimization
+* keep it simple, stupid.
+### Masking
+* Hiding the critical data within less critical data.
+### Tokenization
+* Codewords, baby!
+### Segmentation
+* Splitting the network to keep things separate.
